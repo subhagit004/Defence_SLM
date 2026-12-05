@@ -1,0 +1,10 @@
+{"context":"The proposal was examined against the QR specified by the procurement authority.","acronym":"QR","expansion":"Qualitative Requirements","ambiguous":"true","source":"SAMPLE hand-written demo item"}
+{"context":"Scan the QR on the poster with your phone to open the page.","acronym":"QR","expansion":"Quick Response","ambiguous":"true","source":"SAMPLE hand-written demo item"}
+{"context":"The DAC accorded AoN for the acquisition proposal.","acronym":"AoN","expansion":"Acceptance of Necessity","ambiguous":"false","source":"SAMPLE hand-written demo item"}
+{"context":"The vendor will provide ToT to an Indian production agency.","acronym":"ToT","expansion":"Transfer of Technology","ambiguous":"false","source":"SAMPLE hand-written demo item"}
+{"context":"After opening commercial bids, the L1 vendor was invited for negotiation.","acronym":"L1","expansion":"Lowest Bidder","ambiguous":"false","source":"SAMPLE hand-written demo item"}
+{"context":"The seller bears freight under DAP terms until the named destination.","acronym":"DAP","expansion":"Delivered at Place","ambiguous":"true","source":"SAMPLE hand-written demo item"}
+{"context":"Capital acquisitions follow the DAP issued by the Ministry.","acronym":"DAP","expansion":"Defence Acquisition Procedure","ambiguous":"true","source":"SAMPLE hand-written demo item"}
+{"context":"The SoC was placed before the competent authority for approval.","acronym":"SoC","expansion":"Statement of Case","ambiguous":"true","source":"SAMPLE hand-written demo item"}
+{"context":"The embedded SoC integrates the processor and memory on one chip.","acronym":"SoC","expansion":"System on Chip","ambiguous":"true","source":"SAMPLE hand-written demo item"}
+{"context":"An RFI was issued to industry to gauge available capabilities.","acronym":"RFI","expansion":"Request for Information","ambiguous":"false","source":"SAMPLE hand-written demo item"}
